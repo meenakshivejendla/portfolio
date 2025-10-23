@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!--not visiable-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meenakshi Web Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fanta.css"></head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<body>
+    <header>
+        <a href="/"> meenakshi V</a>
+        <nav>
+            
+                <a target="_blank" href="https://github.com/meenakshivejendla"><i class="fa-brands fa-github"></i></a>
+                <a target="_blank" href="https://www.linkedin.com/in/meenakshi-vejendlaa/"><i class="fa-brands fa-linkedin"></i></a>
+                <a target="_blank" href="mailto:vejendlameenakshi156@gmail.com"><i class="fa-regular fa-envelope"></i></a>
+
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="intro-header">
+                <h1>Hello ! I'm Meenakshi Vejendla</h1>
+                <p>Aspiring Software Engineer</p>
+            </div>
+        
+        <div>
+            <h5 class="intro-desc">About Me</h5>
+            <p>I am a computer Science student specializing in Artificial Intelligence and Machine Learning from Vellore Institute of Technology, Amaravati. Proficient in Java, python, machine learning, deep learning and cloud platforms like AWS,with good problem-solving and team collaboration skills and with interests in software development, AI and Web Development. I enjoy working on innovative projects and continuously learning new technologies and open to opportunities.</p>
+
+        </div>
+        <div class="links-container">
+            <i class="fa-solid fa-arrow-right"></i>
+            <a href="mailto:vejendlameenakshi2004@gmail.com">Email me</a>
+            <a target="_blank" href="https://github.com/meenakshivejendla">Git Hub</a>
+            <a target="_blank" href="https://www.linkedin.com/in/meenakshi-vejendlaa/">LinkedIn</a>
+        </div>
+        <div id="play-game">
+            <button onclick="playGame()">Fun Game..!</button>
+        </div>
+        <div style="display:none" id="color-div">
+            <h4>Pick a Color</h4>
+            <p style="display:none">great now the background color changes..!</p>
+            <input  type="color" id="color-picker" onchange="changeColor()" value="#0084ff">
+            <button style="display:none" onclick="resetColor()">Reset</button>
+        </div>
+
+        </section>
+        <section>
+            <h2>Skills</h2>
+            <div>
+                <ul>
+                    <li>Java</li>   
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                    <li>Web Development</li>
+                    <li>Cloud Technology</li>
+                    <li>Python</li>
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2> Projects </h2>
+            <div class="cards-grid">
+                <div class="project-card">
+                    <div>
+                        <h4>WorkoutDaily</h4>
+                        <div class="tech-list">
+                            <div class="card-button-secondary">
+                                <p>NextJs</p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p><Html/p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p>Css</p>
+                            </div>
+                            
+                        </div>
+                        <p>This is a website that has workout routines for people </p>
+                        <div class="project-links">
+                            <a target="_blank" href="/">view my project Live</a>
+                            <a target="_blank" href="/">Git Hub Code</a>
+                        </div>
+                    </div>
+                    <div class="img-div">
+                        <img src="/" alt="Thumbnail">
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <h4>Obesity Prediction</h4>
+                        <div class="tech-list">
+                            <div class="card-button-secondary">
+                                <p>Python Programming</p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p>Machine Learning Pipelines</p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p>Data Preprocessing</p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p>Model evaluation</p>
+                            </div>
+                            <div class="card-button-secondary">
+                                <p>Model selection</p>
+                            </div>
+
+                            
+                        </div>
+                        <p>This is a Machine learning project that predicts obesity levels based on various factors.</p>
+                        <div class="project-links">
+                            <a target="_blank" href="/">view my project Live</a>
+                            <a target="_blank" href="/">Git Hub Code</a>
+                        </div>
+                    </div>
+                    <div class="img-div">
+                        <img src="/" alt="Thumbnail">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+            
+    </main>
+    <footer>
+        <p> By <a target="_blank" href="https://www.meenakshi.com">Meenakshi</a>🌟The repo on<a target="_blank" href="">Git Hub<a> </p>
+    </footer>
+    <script>
+        const playGameBtn = document.getElementById('play-game');
+        const colorInput = document.getElementById('color-picker');
+        const colorDiv = document.getElementById('color-div');
+        const colorPicker = document.getElementById('color-picker');
+        const hiddenText =document.querySelector('#color-div p');
+        const resetBtn = document.querySelector('#color-div button');
+        
+        function playGame(){
+            playGameBtn.style.display = 'none';
+            colorDiv.style.display = 'block';
+        }
+        function changeColor(){
+            document.body.style.backgroundColor = colorInput.value;
+            hiddenText.textContent = `Great! Now the background color changes to ${colorInput.value}`;
+
+            const selectedColor = colorInput.value;
+            
+            document.body.style.backgroundColor = selectedColor;
+            resetBtn.style.display = 'block';
+            hiddenText.style.display='block';
+            colorInput.style.display='none';
+
+        }
+        function resetColor(){
+            document.body.style.backgroundColor = 'white';
+            resetBtn.style.display = 'none';
+            hiddenText.style.display = 'none';
+            colorInput.style.display = 'block';
+            colorDiv.style.display = 'none';
+            playGameBtn.style.display = 'block';
+
+        }
+
+    </script>
+   
+    
+
+</body>
+</html>
